@@ -6,7 +6,7 @@
 
 **[Try it now: minimumviabletools.github.io/Budgeteer](https://minimumviabletools.github.io/Budgeteer/)**
 
-![The plan in the max scenario, its summary, the switch to the stretch scenario and the new cost chart, ending on the Budgeteer logo and slogan](assets/budgeteer-demo.gif)
+![The plan in the stretch scenario, the switch to the max scenario with its summary, the switch back to stretch and the cost chart, ending on the Budgeteer logo and slogan](assets/budgeteer-demo.gif)
 
 Budgeteer is a project budget calculator for anyone who likes to visually compare budget plans before they enter heavy enterprise solutions. Add what your project needs, see at once if your plan and budget fit together and get a narrative summary for each scenario you create.
 
