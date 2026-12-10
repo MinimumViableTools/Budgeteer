@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="1024" height="1024">
+  <title>Budgetier</title>
+  <!-- Budgetier logo, version 2. Three bars like a small stacked chart, each one with the features of an animal:
+       a mouse with round ears, a giraffe with knobs and spots, a cat with pointed ears. On the Ink surface.
+       Colours are the Ink theme tokens of the Pocketknife design, written out because an image cannot read CSS variables:
+       surface #1a1814, data-internal-staff #3f86d4, data-freelancer #e8a93a, ribbon #ee7c63.
+       Eyes and spots are cut out in the surface colour. Corner radius 6 of 32 is radius-md (6px) at the 32 px size.
+       No gradients, shadows or outlines. -->
+  <rect width="32" height="32" rx="6" fill="#1a1814"/>
+  <!-- mouse, blue: short bar, round ears that stand out to both sides -->
+  <g fill="#3f86d4">
+    <circle cx="6" cy="16.6" r="1.9"/>
+    <circle cx="11.2" cy="16.6" r="1.9"/>
+    <rect x="5.8" y="16" width="5.6" height="10" rx="1"/>
+  </g>
+  <circle cx="7.5" cy="19.8" r=".55" fill="#1a1814"/>
+  <circle cx="9.7" cy="19.8" r=".55" fill="#1a1814"/>
+  <!-- giraffe, mustard: tall bar with two knobs and spots -->
+  <g transform="translate(1.2 0)">
+    <g fill="#e8a93a">
+      <rect x="14.5" y="6.2" width="1" height="2.2" rx=".5"/>
+      <rect x="16.5" y="6.2" width="1" height="2.2" rx=".5"/>
+      <rect x="13" y="8" width="6" height="18" rx="1.4"/>
+    </g>
+    <circle cx="14.9" cy="10.6" r=".55" fill="#1a1814"/>
+    <circle cx="17.1" cy="10.6" r=".55" fill="#1a1814"/>
+    <circle cx="15" cy="15.5" r="1" fill="#1a1814"/>
+    <circle cx="17.3" cy="19" r="1" fill="#1a1814"/>
+    <circle cx="14.9" cy="22.5" r="1" fill="#1a1814"/>
+  </g>
+  <!-- cat, ribbon: mid bar with pointed ears -->
+  <g transform="translate(1.3 0)">
+    <g fill="#ee7c63">
+      <path d="M20.5 15.6 L20.9 12.4 L23.4 15 Z"/>
+      <path d="M26.5 15.6 L26.1 12.4 L23.6 15 Z"/>
+      <rect x="20.5" y="14.6" width="6" height="11.4" rx="1.2"/>
+    </g>
+    <circle cx="22.3" cy="18.2" r=".55" fill="#1a1814"/>
+    <circle cx="24.7" cy="18.2" r=".55" fill="#1a1814"/>
+  </g>
+</svg>
